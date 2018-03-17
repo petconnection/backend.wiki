@@ -59,8 +59,13 @@ Content-Type: application/json
 ## Arguments
 | Name | Value | Description |
 | ---- | ----- | ----------- |
-| name | any string | Filters using the name of the breed |
-| species | any species id | Filters using the specified species id |
+| entity | any entity id | It returns animals of that entity |
+| size | S, M or B (small, medium, big) | It returns animals of that size |
+| sex | M for male or F for female | It returns animals of that sex |
+| breed | any breed id | It returns animals of that breed |
+| is_castrated | boolean | It returns castrated animals |
+| has_chip | boolean | It returns animals that has the chip |
+
 
 ## Response
 | Field         | Type           | Description  |
