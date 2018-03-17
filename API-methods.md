@@ -106,6 +106,33 @@ None
 }
 ```
 # Species
+## Facts
+GET /species
+
+Content-Type: application/json
+## Arguments
+None
+## Response
+| field         | type           | description  |
+| ------------- |:-------------:| ----- |
+| id      | integer | Unique identifier for the species |
+| name      | string | Name of the species |
+
+```
+{
+    "count": 1,
+    "next": null,
+    "previous": null,
+    "results": [
+        {
+            "id": 1,
+            "name": "dog"
+        }
+    ]
+}
+```
+
+
 
 # Breed
 ## Facts
