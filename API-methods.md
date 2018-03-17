@@ -108,3 +108,34 @@ None
 # Species
 
 # Breed
+## Facts
+GET /breeds
+
+Content-Type: application/json
+## Arguments
+| Name | Value | Description |
+| ---- | ----- | ----------- |
+| name | any string | Filters using the name of the breed |
+| species | any species id | Filters using the specified species id |
+
+## Response
+| field         | type           | description  |
+| ------------- |:-------------:| ----- |
+| id      | integer | Unique identifier for the entity |
+| name      | string | Name of the entity |
+| species      | integer | Unique id of its corresponding species |
+
+```
+{
+    "count": 1,
+    "next": null,
+    "previous": null,
+    "results": [
+        {
+            "id": 3,
+            "species": 2,
+            "name": "husky"
+        }
+    ]
+}
+```
