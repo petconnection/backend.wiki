@@ -11,7 +11,9 @@ Content-Type: application/json
 | field         | type           | description  |
 | ------------- |:-------------:| ----- |
 | id      | integer | unique identifier for the entity |
-| name      | string | unique identifier for the entity |
+| name      | string | name of the entity |
+| email      | string | contact email for this entity |
+| location      | string | adress where you can find this entity |
 
 # Animals
 ## Facts
