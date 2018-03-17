@@ -26,6 +26,7 @@ GET /entities
 
 Content-Type: application/json
 ## Arguments
+None
 ## Response
 | field         | type           | description  |
 | ------------- |:-------------:| ----- |
@@ -33,6 +34,22 @@ Content-Type: application/json
 | name      | string | name of the entity |
 | email      | string | contact email for this entity |
 | location      | string | adress where you can find this entity |
+
+```
+{
+    "count": 1,
+    "next": null,
+    "previous": null,
+    "results": [
+        {
+            "id": 1,
+            "email": "aragonia@gmail.com",
+            "name": "Aragonia",
+            "location": "Palma"
+        }
+    ]
+}
+```
 
 # Animals
 ## Facts
