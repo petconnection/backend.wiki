@@ -1,6 +1,6 @@
 All responses are JSON and uses the same format. The only thing that changes is the type of the object in the field results.
 
-| field         | type           | description  |
+| Field         | Type           | Description  |
 | ------------- |:-------------:| ----- |
 | count      | integer | Number of objects found for this query in this page |
 | next     | string | URL to the next page of the query results |
@@ -28,7 +28,7 @@ Content-Type: application/json
 ## Arguments
 None
 ## Response
-| field         | type           | description  |
+| Field         | Type           | Description  |
 | ------------- |:-------------:| ----- |
 | id      | integer | Unique identifier for the entity |
 | name      | string | Name of the entity |
@@ -57,9 +57,13 @@ GET /animals
 
 Content-Type: application/json
 ## Arguments
-None
+| Name | Value | Description |
+| ---- | ----- | ----------- |
+| name | any string | Filters using the name of the breed |
+| species | any species id | Filters using the specified species id |
+
 ## Response
-| field         | type           | description  |
+| Field         | Type           | Description  |
 | ------------- |:-------------:| ----- |
 | id      | integer | Unique identifier of the animal |
 | name      | string | Name of the animal |
@@ -113,7 +117,7 @@ Content-Type: application/json
 ## Arguments
 None
 ## Response
-| field         | type           | description  |
+| Field         | Type           | Description  |
 | ------------- |:-------------:| ----- |
 | id      | integer | Unique identifier for the species |
 | name      | string | Name of the species |
@@ -146,10 +150,10 @@ Content-Type: application/json
 | species | any species id | Filters using the specified species id |
 
 ## Response
-| field         | type           | description  |
+| Field         | Type           | Description  |
 | ------------- |:-------------:| ----- |
-| id      | integer | Unique identifier for the entity |
-| name      | string | Name of the entity |
+| id      | integer | Unique identifier for the breed |
+| name      | string | Name of the breed |
 | species      | integer | Unique id of its corresponding species |
 
 ```
