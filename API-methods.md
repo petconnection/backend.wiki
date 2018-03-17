@@ -70,7 +70,7 @@ Content-Type: application/json
 | breed      | integer | Id of the breed of the animal |
 | sex      | string | M for male, F for female |
 | size      | string | --- |
-| weight      | float | Current weight of the animal in kilograms |
+| weight      | string | Current weight of the animal in kilograms |
 | registration      | string | Date and time in ISO format when the animal has been added to our system |
 | entity      | integer | Id of the entity responsible of this animal |
 | pic      | string | URL to a picture of the animal |
@@ -98,7 +98,7 @@ Content-Type: application/json
                 "comments": ""
             },
             "name": "Bobby",
-            "weight": 15.00,
+            "weight": "15.00",
             "size": "M",
             "sex": "M",
             "registration": "2018-03-17T18:35:11.126486+01:00",
